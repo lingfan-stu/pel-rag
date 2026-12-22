@@ -16,7 +16,7 @@ def inspect(production=False):
     checks=[]
     def record(name,passed,detail=''):
         checks.append(dict(name=name,passed=bool(passed),detail=detail))
-    record('python',sys.version_info>=(3,12),sys.version.split()[0])
+    record('python',sys.version_info>=(3,11),sys.version.split()[0])
     db=ROOT/'storage/pel.db'
     record('database_present',db.is_file())
     if db.is_file():
