@@ -1,0 +1,49 @@
+﻿status,league_type,league_id,season,start_time,is_top,tv_show_score_rank,league_icon,league_name,end_time,year,league_desc,target_pel
+1,PEL,2026CJB,S4,2026-12-15 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2026CJB.png,2026和平精英刺激杯,2026-12-28 00:00:00,2026,2026刺激杯,False
+2,PMGC,2026PMGC_S1,S1,2026-11-26 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2026PMGC_S1.png,2026和平精英全球总决赛,2026-12-14 00:00:00,2026,2026和平精英全球总决赛,False
+2,PEN,2026PELTEST_S3,S2,2026-08-03 16:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2026PEL_S2.png,2026PEL视频号测试,2026-08-09 00:00:00,2026,2026PEL视频号测试,False
+2,PSI,2026PSI,S5,2026-07-02 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/https://hpjytv-pic.tga.qq.com/588e68d1544d4d124d414c80fc33740c.png,2026PSI摸金杯年中总决赛,2026-07-20 00:00:00,2026,2026PSI摸金杯年中总决赛,False
+2,PMGC,2026PMMI,S1,2026-06-28 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2025PMMI.png,2026和平精英澳门邀请赛,2026-07-05 00:00:00,2026,2026和平精英澳门邀请赛,False
+2,PEL,2026PEL_S2,S2,2026-05-28 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2026PEL_S2.png,2026PEL夏季赛,2026-08-31 00:00:00,2026,2026PEL夏季赛,True
+2,PEL,2026PEL_S1,S1,2026-02-05 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2026PEL_S1.png,2026PEL春季赛,2026-04-27 00:00:00,2026,2026PEL春季赛,True
+2,PMGC,2025PMGC_S1,S2,2025-11-24 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2025PMGC_S1.png,2025和平精英全球总决赛,2025-12-15 00:00:00,2025,2025和平精英全球总决赛,False
+2,PEL,2025PEL_S2,S2,2025-07-03 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2025PEL_S2.png,2025PEL夏季赛,2025-09-22 00:00:00,2025,2025PEL夏季赛,True
+2,PMHI,2025PMHI_S1,S1,2025-06-27 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2025PMHI_S1.png,和平精英香港邀请赛,2025-06-30 00:00:00,2025,和平精英香港邀请赛,False
+2,PEL,2025PEL_S1,S1,2025-02-20 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2025PEL_S1.png,2025PEL春季赛,2025-05-18 23:59:59,2025,2025PEL春季赛,True
+2,PMGC,2024PMGC_Z1,S2,2024-10-31 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2024PMGC_Z1.png,2024和平精英全球总决赛,2024-12-08 23:59:59,2024,2024和平精英全球总决赛,False
+2,PMGC,2024PMGC_S1,S2,2024-10-17 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2024PMGC_S1.png,全球总决赛PEL资格赛,2024-10-21 00:00:00,2024,全球总决赛PEL资格赛,False
+2,PEL,2024PEL_S2,S2,2024-08-08 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2024PEL_S2.png,2024PEL秋季赛,2024-10-14 00:00:00,2024,2024PEL秋季赛,True
+2,PMWC,2024PMWC_S1,S1,2024-07-19 12:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2024PMWC_S1.png,2024和平精英世界杯,2024-07-28 23:59:00,2024,2024和平精英世界杯,False
+2,PMRC,2024PMRC_S1,S1,2024-06-28 00:00:00,0,1,https://res.hpjyesport.qq.com/hpjy/static/image/league/2024PMRC_S1.png,和平精英区域对抗赛,2024-06-30 23:59:59,2024,和平精英区域对抗赛,False
+2,PEN,2024PSI_S4,S1,2024-06-13 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2024PSI_S4.png,2024和平精英国际主播邀请赛,2024-07-06 23:59:00,2024,2024和平精英国际主播邀请赛,False
+2,PEN,2024PEN_S1,S1,2024-05-24 10:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2024PEN_S1.png,2024和平精英新势力联赛,2024-05-26 23:00:00,2024,2024和平精英新势力联赛,False
+2,PMGO,2024PMGO_S1,S2,2024-04-05 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2024PMGO_S1.png,PMGO全球公开赛,2024-04-08 02:00:00,2024,PMGO全球公开赛,False
+2,PMGO,2024PMGO_Z1,S1,2024-03-08 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2024PMGO_Z1.png,全球公开赛PEL赛区资格赛,2024-03-10 23:59:59,2024,全球公开赛PEL赛区资格赛,False
+2,PEL,2024PEL_S1,S1,2024-02-22 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2024PEL_S1.png,2024 PEL 春季赛,2024-05-20 00:00:00,2024,2024 PEL 春季赛,True
+2,PEN,2024PELDJD,S1,2024-01-25 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2024PELDJD.png,2024PEL度假岛杯,2024-02-04 00:00:00,2024,2024PEL度假岛杯,False
+2,PMGC,2023PMGC_S2,S2,2023-11-02 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/,2023全球总决赛,2023-12-11 01:00:00,2023,2023全球总决赛,False
+2,PEN,2023JSJYB_S1,S1,2023-10-24 18:30:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/,绝世精英杯,2023-10-29 22:00:00,2023,绝世精英杯,False
+2,PMGC,2023QYDKS_S1,S1,2023-10-20 17:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/,2023区域对抗赛,2023-10-22 23:00:00,2023,2023和平区域对抗赛,False
+2,YY,2023HPYY_S1,S1,2023-09-27 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/,和平精英亚运版本,2023-10-02 00:00:00,2023,和平精英亚运版本,False
+2,PMGC,2023PMGC_S1,S1,2023-08-24 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/,全球总决赛PEL资格赛,2023-08-28 00:00:00,2023,全球总决赛PEL资格赛,False
+2,PMGC,2023PMWI_S1,S1,2023-07-14 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/,和平精英世界特邀赛,2023-07-17 00:00:00,2023,和平精英世界特邀赛,False
+2,PEL,2023PEL_S2,S2,2023-06-01 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2023PEL_S2.png,2023 PEL 夏季赛,2023-08-21 00:00:00,2023,2023 PEL 夏季赛,True
+2,PEN,2023psis3,S3,2023-04-29 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/,PSI国际主播公开赛S3,2023-05-28 23:59:59,2023,PSI国际主播公开赛S3,False
+2,PSI,2023PSI_S3,S3,2023-04-29 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/,PSI国际主播公开赛S3,2023-05-28 23:59:59,2023,PSI国际主播公开赛S3,False
+2,PEL,2023PEL_S1,S1,2023-02-09 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2023PEL_S1.png,2023 PEL 春季赛,2023-04-22 23:59:59,2023,2023 PEL 春季赛,True
+2,PMGC,2022PMGC_Z1,Z1,2022-11-10 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/,2022 全球总决赛,2023-01-09 00:00:00,2022,2022 全球总决赛,False
+2,PMGC,2022PMGC_S1,S1,2022-10-06 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/,2022 PMGC PEL赛区资格赛,2022-10-31 00:00:00,2022,2022 PMGC PEL赛区资格赛,False
+2,PEL,2022PEL_S2,S2,2022-06-16 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2022PEL_S2.png,2022 PEL 夏季赛,2022-08-21 23:59:00,2022,2022 PEL 夏季赛,True
+2,PSI,2022PSI_S2,S2,2022-04-15 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/,PSI国际主播公开赛S2,2022-11-30 23:59:59,2022,PSI国际主播公开赛S2,False
+2,PEL,2022PEL_S1,S1,2022-03-04 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2022PEL_S1.png,2022 PEL 春季赛,2022-05-22 23:59:00,2022,2022 PEL 春季赛,True
+2,PEL,2021PEL_S4,S4,2021-10-21 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2021PEL_S4.png,2021PELS4,2021-11-28 23:59:00,2021,2021年PEL职业联赛S4赛季,True
+2,PEL,2021PEL_S3,S3,2021-08-19 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2021PEL_S3.png,2021PELS3,2021-10-03 23:59:00,2021,2021年PEL职业联赛S3赛季,True
+2,PSC,2021PSC,S1,2021-07-22 00:00:00,0,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2021pel_s1.png,2021PSC,2021-07-31 23:59:59,2021,2021年PSC超级杯,False
+2,PEL,2021PEL_S2,S2,2021-04-30 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2021pel_s2.png,2021PELS2,2021-06-13 23:59:00,2021,2021年PEL职业联赛S2赛季,True
+2,PEI,2021PEI_S1,S1,2021-04-22 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2021pei_s1.png,2021PEIS1,2021-04-29 23:59:00,2021,2021年PEI亚洲邀请赛S1赛季,False
+2,PEL,2021PEL_S1,S1,2021-03-11 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2021pel_s1.png,2021PELS1,2021-04-18 23:59:00,2021,2021年PEL职业联赛S1赛季,True
+2,GC,2020GC_S1,S1,2020-11-24 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2020gc_s1.png,2020和平精英全球总决赛,2021-01-24 23:59:00,2020,2020和平精英全球总决赛,False
+2,PEC,2020PEC_S2,S2,2020-11-14 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2020pec_s2.png,2020PECS2,2020-11-15 23:59:00,2020,2020年PEC国际冠军杯S2赛季,False
+2,PEL,2020PEL_S3,S3,2020-09-25 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2020pel_s3.png,2020PELS3,2020-10-25 23:59:00,2020,2020年PEL职业联赛S3赛季,True
+2,PEL,2020PEL_S2,S2,2020-07-24 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/2020pel_s2.png,2020PELS2,2020-08-23 23:59:00,2020,2020年PEL职业联赛S2赛季,True
+2,PEL,2020PEL_S1,S1,2020-03-19 00:00:00,1,0,https://res.hpjyesport.qq.com/hpjy/static/image/league/20200110.png,2020PELS1,2020-06-21 23:59:00,2020,2020年PEL职业联赛S1赛季,True

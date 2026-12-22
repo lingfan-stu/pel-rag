@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://gp.qq.com/act/a20210207match_data/pc_member.html?user_id=60010488",
+    "bytes": 23831,
+    "scripts": [],
+    "labels": {
+      "出场": false,
+      "场次": true,
+      "积分": false,
+      "赛程": true,
+      "荣誉": false,
+      "选手": true
+    }
+  },
+  {
+    "url": "https://gp.qq.com/act/a20210207match_data/pc_club.html",
+    "bytes": 16078,
+    "scripts": [
+      "js/public.js"
+    ],
+    "labels": {
+      "出场": false,
+      "场次": false,
+      "积分": false,
+      "赛程": true,
+      "荣誉": false,
+      "选手": true
+    }
+  },
+  {
+    "url": "https://gp.qq.com/act/a20210207match_data/schedules.html",
+    "bytes": 21720,
+    "scripts": [
+      "js/public.js",
+      "js/laydate.min.js",
+      "js/schedules.js"
+    ],
+    "labels": {
+      "出场": false,
+      "场次": false,
+      "积分": true,
+      "赛程": true,
+      "荣誉": false,
+      "选手": true
+    }
+  }
+]

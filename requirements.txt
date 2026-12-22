@@ -1,0 +1,8 @@
+streamlit==1.68.0
+plotly==7.2.0
+pandas==3.0.5
+chromadb==1.5.9
+fastembed==0.10.0
+openai==3.74.1
+python-dotenv==1.2.4
+PyYAML==6.0.3
