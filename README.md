@@ -2,6 +2,8 @@
 
 阶段六已准备 Git 排除规则、独立数据包、生产登录、systemd 服务、HTTPS 代理模板和备份恢复工具。实际 ECS 与远程仓库尚待配置，详见 [阿里云部署指南](deploy/阿里云部署指南.md)。部署验收脚本为 `validate_deploy.py`，结果位于 `exports/stage6/validation.json`。
 
+远程 Git 已完成，代码按项目所有者授权公开托管于 [lingfan-stu/pel-rag](https://github.com/lingfan-stu/pel-rag)。`main` 已推送并核对。ECS 实际安装及外部访问尚未完成，密钥、数据库和模型不在仓库中。
+
 首次使用 Git 和 ECS，可按 [Git 托管与服务器部署操作清单](deploy/Git托管与服务器部署操作清单.md) 操作，清单针对已购买的 Alibaba Cloud Linux 3，并区分 Windows 本机命令与服务器命令。
 
 问答已升级为百炼语义理解与工具选择，支持口语表达、连续追问、赛季趋势与单指标最高值分析，并增加对比雷达图。实现与限制见 [语义理解升级说明](问答系统语义理解升级说明.md)。新增离线检查使用 `& '.\.venv\Scripts\python.exe' validate_conversation.py`，真实模型检查追加 `--live`，会产生 API 用量。

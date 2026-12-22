@@ -2,6 +2,8 @@
 
 本清单针对目前已购买的 Alibaba Cloud Linux 3、2 核 4 GiB 实例。以下 Git 托管以 GitHub 私有仓库为示例，也可以使用 Gitee。服务器的公网 IP、登录状态和出网通道尚未验证，以下服务器命令尚未代为执行。
 
+当前项目已按所有者明确授权推送到公开仓库 `https://github.com/lingfan-stu/pel-rag.git`。本机 `origin` 和 `main` 跟踪关系已配置，下面的仓库创建及 `remote add` 步骤无需重复。实际 ECS 可直接克隆公开仓库，无需私有仓库部署密钥。以下私有仓库步骤保留供其他项目参考。
+
 ## 三个位置各自负责什么
 
 | 位置 | 作用 |
@@ -24,7 +26,7 @@ git remote add origin https://github.com/YOUR_USERNAME/pel-rag.git
 git push -u origin main
 ```
 
-当前已确认没有 origin，上述 add 适用。推送如弹出浏览器登录，使用自己的 GitHub 账号完成认证。如终端要求令牌，仅在本机认证界面输入，不写到命令、URL 或聊天中。首次快照作者是 Codex，后续团队提交可设置本仓库的真实作者信息。
+上述 add 仅用于首次关联远程。本项目已完成关联，后续使用 `git push`。推送如弹出浏览器登录，使用自己的 GitHub 账号完成认证。如终端要求令牌，仅在本机认证界面输入，不写到命令、URL 或聊天中。首次快照作者是 Codex，后续团队提交可设置本仓库的真实作者信息。
 
 推送后刷新仓库，应看到 app.py、deploy、data 等文件。`.env`、`.env.server`、storage、raw、dist 和运行日志均被排除，数据库通过独立数据包传输。
 
