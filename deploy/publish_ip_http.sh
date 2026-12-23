@@ -23,15 +23,16 @@ else
   echo '[1/5] No .git directory; using existing code.'
 fi
 
+curl_local() { curl --noproxy '*' -fsS "$@"; }
 echo '[2/5] Checking application service...'
-if ! curl --fail -fsS http://127.0.0.1:8501/_stcore/health >/dev/null; then
+if ! curl_local http://127.0.0.1:8501/_stcore/health >/dev/null; then
   systemctl enable --now pel-rag
   for _ in 1 2 3 4 5 6 7 8 9 10; do
-    curl --fail -fsS http://127.0.0.1:8501/_stcore/health >/dev/null && break
+    curl_local http://127.0.0.1:8501/_stcore/health >/dev/null && break
     sleep 2
   done
 fi
-curl --fail -fsS http://127.0.0.1:8501/_stcore/health >/dev/null
+curl_local http://127.0.0.1:8501/_stcore/health >/dev/null
 
 CONF=/etc/nginx/conf.d/pel-rag.conf
 echo '[3/5] Installing Nginx HTTP proxy...'
@@ -53,7 +54,8 @@ fi
 echo '[4/5] Validating and starting Nginx...'
 nginx -t
 systemctl enable --now nginx
-curl --fail -fsS http://127.0.0.1/_stcore/health >/dev/null
+systemctl reload nginx
+curl_local -H "Host: $PUBLIC_IP" http://127.0.0.1/_stcore/health >/dev/null
 
 echo '[5/5] Service status:'
 systemctl is-active pel-rag nginx

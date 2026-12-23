@@ -1,6 +1,6 @@
 # Git 托管与服务器部署操作清单
 
-本清单针对目前已购买的 Alibaba Cloud Linux 3、2 核 4 GiB 实例。已通过 Workbench 登录，在 `/opt/pel-rag` 克隆公开仓库、安装 Python 3.11 与项目依赖并恢复数据，SQL 和文字检索检查通过。秘密配置、常驻服务和公网访问仍待完成。以下私有仓库示例供其他项目参考。
+本清单针对目前已购买的 Alibaba Cloud Linux 3、2 核 4 GiB 实例。已通过 Workbench 登录，在 `/opt/pel-rag` 克隆公开仓库、安装 Python 3.11 与项目依赖并恢复数据，SQL 和文字检索检查通过；秘密配置、systemd 常驻服务、安全组 TCP 80 与 Nginx HTTP 公网入口均已完成验收，当前入口为 `http://8.136.218.176`。以下私有仓库示例供其他项目参考。
 
 当前项目已按所有者明确授权推送到公开仓库 `https://github.com/lingfan-stu/pel-rag.git`。本机 `origin` 和 `main` 跟踪关系已配置，下面的仓库创建及 `remote add` 步骤无需重复。实际 ECS 可直接克隆公开仓库，无需私有仓库部署密钥。以下私有仓库步骤保留供其他项目参考。
 

@@ -1,10 +1,10 @@
 # PEL 职业选手数据库与可视化平台
 
-阶段六已准备 Git 排除规则、独立数据包、生产登录、systemd 服务、HTTPS 代理模板和备份恢复工具，已在真实 ECS 上完成依赖安装、数据恢复与检索验证。生产配置、常驻服务和外部访问仍待完成，详见 [阶段六验收报告](阶段六_部署准备与验收报告.md)。部署验收脚本为 `validate_deploy.py`，本地结果位于 `exports/stage6/validation.json`。
+阶段六已完成阿里云 ECS 公网发布，当前入口为 `http://8.136.218.176`（HTTP + 共享访问密码，仅适合课程演示；访问密码明文传输，HTTPS 证书待后续启用）。已完成安全组放行 80、Nginx 反向代理、systemd 常驻服务、真实百炼问答、SQLite 问答日志、重启持久化与私有备份验收，详见 [阶段六验收报告](阶段六_部署准备与验收报告.md)。部署验收脚本为 `validate_deploy.py`，本地结果位于 `exports/stage6/validation.json`。
 
 远程 Git 已完成，代码按项目所有者授权公开托管于 [lingfan-stu/pel-rag](https://github.com/lingfan-stu/pel-rag)。`main` 已推送，ECS 代码位于 `/opt/pel-rag`。服务器上的 56,910 条统计、23 个检索片段和模型缓存检查通过。密钥、数据库和模型不在仓库中。
 
-首次使用 Git 和 ECS，可按 [Git 托管与服务器部署操作清单](deploy/Git托管与服务器部署操作清单.md) 操作，清单针对已购买的 Alibaba Cloud Linux 3，并区分 Windows 本机命令与服务器命令。
+首次使用 Git 和 ECS，可按 [Git 托管与服务器部署操作清单](deploy/Git托管与服务器部署操作清单.md) 操作，清单针对已购买的 Alibaba Cloud Linux 3，并区分 Windows 本机命令与服务器命令。一键 HTTP 发布脚本为 `deploy/publish_ip_http.sh`；HTTPS 升级步骤见 [公网 IP、HTTPS 与网站密码登录](deploy/IP公网HTTPS部署.md)。
 
 问答已升级为百炼语义理解与工具选择，支持口语表达、连续追问、赛季趋势与单指标最高值分析，并增加对比雷达图。实现与限制见 [语义理解升级说明](问答系统语义理解升级说明.md)。新增离线检查使用 `& '.\.venv\Scripts\python.exe' validate_conversation.py`，真实模型检查追加 `--live`，会产生 API 用量。
 
