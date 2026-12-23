@@ -10,6 +10,7 @@ dnf install -y python3.11 git nginx
 cd /opt/pel-rag
 python3.11 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python deploy/enable_sqlite_compat.py
 .venv/bin/python -c 'import sqlite3; print("SQLite",sqlite3.sqlite_version); import chromadb; print("Chroma import passed")'
 id pel >/dev/null 2>&1 || useradd --system --home-dir /opt/pel-rag --shell /sbin/nologin pel
 install -d -o pel -g pel -m 700 storage chroma_db exports
