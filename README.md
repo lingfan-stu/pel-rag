@@ -1,8 +1,8 @@
 # PEL 职业选手数据库与可视化平台
 
-阶段六已准备 Git 排除规则、独立数据包、生产登录、systemd 服务、HTTPS 代理模板和备份恢复工具。实际 ECS 与远程仓库尚待配置，详见 [阿里云部署指南](deploy/阿里云部署指南.md)。部署验收脚本为 `validate_deploy.py`，结果位于 `exports/stage6/validation.json`。
+阶段六已准备 Git 排除规则、独立数据包、生产登录、systemd 服务、HTTPS 代理模板和备份恢复工具，已在真实 ECS 上完成依赖安装、数据恢复与检索验证。生产配置、常驻服务和外部访问仍待完成，详见 [阶段六验收报告](阶段六_部署准备与验收报告.md)。部署验收脚本为 `validate_deploy.py`，本地结果位于 `exports/stage6/validation.json`。
 
-远程 Git 已完成，代码按项目所有者授权公开托管于 [lingfan-stu/pel-rag](https://github.com/lingfan-stu/pel-rag)。`main` 已推送并核对。ECS 实际安装及外部访问尚未完成，密钥、数据库和模型不在仓库中。
+远程 Git 已完成，代码按项目所有者授权公开托管于 [lingfan-stu/pel-rag](https://github.com/lingfan-stu/pel-rag)。`main` 已推送，ECS 代码位于 `/opt/pel-rag`。服务器上的 56,910 条统计、23 个检索片段和模型缓存检查通过。密钥、数据库和模型不在仓库中。
 
 首次使用 Git 和 ECS，可按 [Git 托管与服务器部署操作清单](deploy/Git托管与服务器部署操作清单.md) 操作，清单针对已购买的 Alibaba Cloud Linux 3，并区分 Windows 本机命令与服务器命令。
 

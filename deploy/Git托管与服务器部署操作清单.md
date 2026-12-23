@@ -1,6 +1,6 @@
 # Git 托管与服务器部署操作清单
 
-本清单针对目前已购买的 Alibaba Cloud Linux 3、2 核 4 GiB 实例。以下 Git 托管以 GitHub 私有仓库为示例，也可以使用 Gitee。服务器的公网 IP、登录状态和出网通道尚未验证，以下服务器命令尚未代为执行。
+本清单针对目前已购买的 Alibaba Cloud Linux 3、2 核 4 GiB 实例。已通过 Workbench 登录，在 `/opt/pel-rag` 克隆公开仓库、安装 Python 3.11 与项目依赖并恢复数据，SQL 和文字检索检查通过。秘密配置、常驻服务和公网访问仍待完成。以下私有仓库示例供其他项目参考。
 
 当前项目已按所有者明确授权推送到公开仓库 `https://github.com/lingfan-stu/pel-rag.git`。本机 `origin` 和 `main` 跟踪关系已配置，下面的仓库创建及 `remote add` 步骤无需重复。实际 ECS 可直接克隆公开仓库，无需私有仓库部署密钥。以下私有仓库步骤保留供其他项目参考。
 
@@ -9,7 +9,7 @@
 | 位置 | 作用 |
 |---|---|
 | Windows 本机 `D:\Codexworksapce\小组作业\pel-rag` | 开发、测试、Git 提交、生成数据包 |
-| GitHub 或 Gitee 私有仓库 | 保存代码版本，供团队协作及服务器获取 |
+| 已授权的 GitHub 公开仓库 | 保存代码版本，供团队协作及服务器获取 |
 | 阿里云 ECS | 常驻运行 Python 网站、SQLite、ChromaDB 和本地小型向量模型 |
 
 Qwen 对话模型由百炼 API 提供。ECS 上运行的是应用和数据服务，百炼 API Key 由独立服务器配置提供。
@@ -46,9 +46,9 @@ free -h
 df -h /
 ```
 
-预计系统为 Alibaba Cloud Linux 3，但仍需以终端输出为准。脚本支持 root 或通过 sudo 安装，不更改系统默认 Python。
+终端已确认系统为 Alibaba Cloud Linux 3.2104 U14.2。脚本支持 root 或通过 sudo 安装，不更改系统默认 Python；旧版 SQLite 的兼容处理仅作用于项目虚拟环境。
 
-目前截图没有公网 IP。Workbench 私网登录可用于管理，但不能让普通外部浏览器访问网站。还需要确认服务器是否已有 NAT 等出网通道，否则依赖下载、Git 拉取和百炼调用也会受影响。
+目前未配置公网访问入口。Workbench 私网登录可用于管理；Git 拉取、依赖下载和百炼端点的出网连接已实际验证。出网可用不代表外部浏览器可以访问网站。
 
 若采用直接公网访问方案，可在实例详情的“分配公网 IP”或“全部操作 → 更改带宽”进入配置页，将带宽设置为大于零。先核对计费方式与费用，再由本人确认开通。没有自动开通公网带宽或购买 EIP。
 
@@ -89,7 +89,7 @@ cd /opt/pel-rag
 sudo bash deploy/bootstrap_alinux3.sh
 ```
 
-安装脚本为本系统安装 Python 3.11、Git 和 Nginx，建立独立虚拟环境，安装固定依赖，并检查 SQLite 版本和 Chroma 导入。该 Linux 环境尚未实测，如命令报错应停止并保留错误输出。
+安装脚本为本系统安装 Python 3.11、Git 和 Nginx，建立独立虚拟环境，安装固定依赖，并检查 SQLite 版本和 Chroma 导入。上述依赖、SQLite 兼容处理及数据恢复已在真实 ECS 验证；脚本配置生产用户和常驻服务的步骤仍待执行。
 
 安装成功后恢复数据和启动服务。
 
@@ -127,10 +127,14 @@ sudo journalctl -u pel-rag -n 50 --no-pager
 
 正式共享使用 Nginx HTTPS 反向代理。Alibaba Cloud Linux 3 的站点文件位于 `/etc/nginx/conf.d/pel-rag.conf`，模板为 deploy/nginx.conf.example，须替换域名和证书路径并通过 nginx -t 后启用。没有域名证书时，先完成隧道验收，再根据实际演示范围确定公网入口。
 
-## 5. 设置服务器从私有 Git 获取更新
+## 5. 从 Git 获取更新
+
+本实例已经克隆公开仓库，`/opt/pel-rag` 包含 `.git`，可以使用 `git -C /opt/pel-rag pull --ff-only` 获取更新。更新前备份数据，并按变更检查依赖、执行验证、重启服务。无需为公开仓库配置部署密钥。
+
+以下仅适用于未来改用私有仓库或代码压缩包部署的情况：
 
 GitHub 可为该仓库配置只读 Deploy key，服务器保管私钥，GitHub 仓库 Settings → Deploy keys 只填写公钥，不勾选写入权限。生成新密钥前检查路径，不能覆盖已有密钥。然后使用仓库的 SSH 地址克隆至全新目录。
 
 通过发布包安装的 /opt/pel-rag 默认不包含 .git。不能直接在该目录执行 git pull。需要将远程仓库克隆到新的代码目录，核对版本后迁移现有忽略目录并切换服务，或先在新的发布目录生成下一版代码包。具体切换时先做私有备份，避免覆盖运行中的数据库。
 
-部署密钥说明见 [GitHub 官方文档](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys)。私有仓库推送、服务器真实安装和公网访问仍待实际账号连接后执行。
+部署密钥说明见 [GitHub 官方文档](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys)。本项目公开托管和服务器依赖、数据安装已经完成，生产配置与公网访问仍待完成。
